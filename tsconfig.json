@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+<<<<<<< HEAD
+  ],
+  "include": ["src"]
+
+=======
+  ]
+>>>>>>> d3dc3b9a563a932284731f87243f2c9c07f934a0
+}
